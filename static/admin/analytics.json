@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-06T11:41:15.406151Z",
+  "generated": "2026-12-07T01:44:32.265942Z",
   "period": {
-    "start": "2025-12-06",
-    "end": "2026-12-06"
+    "start": "2025-12-07",
+    "end": "2026-12-07"
   },
-  "total": 384,
+  "total": 386,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -486,6 +486,10 @@
     {
       "date": "2026-12-05",
       "count": 12
+    },
+    {
+      "date": "2026-12-06",
+      "count": 2
     }
   ],
   "hits": [
@@ -507,7 +511,7 @@
     },
     {
       "path": "/links",
-      "count": 24
+      "count": 25
     },
     {
       "path": "/en",
@@ -576,6 +580,10 @@
     {
       "path": "/editions/2025",
       "count": 2
+    },
+    {
+      "path": "/en/legal/notice",
+      "count": 1
     },
     {
       "path": "/es/contact",
@@ -687,26 +695,26 @@
     }
   ],
   "by_lang": {
-    "en": 93,
+    "en": 94,
     "es": 24
   },
   "by_section": {
     "inici": 110,
     "404.html": 76,
     "editions": 112,
-    "links": 29,
+    "links": 30,
     "about": 17,
     "contact": 24,
     "cosmo-circle": 5,
     "debora-mart%C3%ADnez-s%C3%A1nchez": 2,
+    "legal": 2,
     "6-estenopos-y-ojo-de-lata": 1,
     "diy": 1,
     "xavi-bassols": 1,
     "joan-linux-mart%C3%ADnez": 1,
     "caja-knubovetz-caja-k": 2,
     "holga-120-wpc": 1,
-    "homemade-diy-camera": 1,
-    "legal": 1
+    "homemade-diy-camera": 1
   },
   "noticies_top": [],
   "festivals_top": [],
@@ -913,7 +921,8 @@
       "2026-11-13": 1,
       "2026-11-15": 1,
       "2026-11-23": 1,
-      "2026-12-05": 1
+      "2026-12-05": 1,
+      "2026-12-06": 1
     },
     "/en": {
       "2026-06-11": 1,
@@ -1045,6 +1054,9 @@
     "/editions/2025": {
       "2026-06-11": 1,
       "2026-07-01": 1
+    },
+    "/en/legal/notice": {
+      "2026-12-06": 1
     },
     "/es/contact": {
       "2026-11-30": 1
@@ -1344,7 +1356,8 @@
       "2026-11-13": 1,
       "2026-11-15": 1,
       "2026-11-23": 1,
-      "2026-12-05": 1
+      "2026-12-05": 1,
+      "2026-12-06": 1
     },
     "contact": {
       "2026-09-11": 2,
@@ -1394,6 +1407,10 @@
       "2026-10-10": 1,
       "2026-11-08": 1
     },
+    "legal": {
+      "2026-10-05": 1,
+      "2026-12-06": 1
+    },
     "caja-knubovetz-caja-k": {
       "2026-06-20": 1,
       "2026-10-11": 1
@@ -1415,9 +1432,6 @@
     },
     "homemade-diy-camera": {
       "2026-10-09": 1
-    },
-    "legal": {
-      "2026-10-05": 1
     }
   },
   "browsers": [
@@ -1572,7 +1586,7 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 237
+      "count": 239
     },
     {
       "name": "Google",
